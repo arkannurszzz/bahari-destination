@@ -1,0 +1,29 @@
+# Common
+.DS_Store
+Thumbs.db
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env
+.env.local
+
+# Claude AI local settings
+.claude/settings.local.json
+
+# Documentation & Notes (project-specific)
+update.md
+notes.md
+TODO.md
+
+# Test files
+test-*.html
+*-test.html
+
+# Temporary files
+*_temp.*
+*.tmp
+*.bak

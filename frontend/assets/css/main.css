@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================================
+   DESIGN TOKEN SYSTEM
+   Greyscale + One Yellow (Dual Light/Dark Mode)
+   Based on README UI/UX Guideline Section II
+   ============================================ */
+
+@layer base {
+  /* ===== LIGHT MODE (Default) ===== */
+  :root {
+    /* Background Tokens */
+    --color-bg-primary: #FFFFFF;        /* Pure white for main bg */
+    --color-bg-surface: #FDF8F5;        /* Off-white/Tan for cards */
+
+    /* Text Tokens */
+    --color-text-primary: #202020;      /* Blackish for main text */
+    --color-text-secondary: #707070;    /* Medium grey for secondary */
+
+    /* Border Tokens */
+    --color-border-subtle: #E0E0E0;     /* Light grey for borders */
+
+    /* Accent Tokens (Dynamic Yellow) */
+    --color-accent-primary: #FFD60A;    /* Dynamic Yellow */
+    --color-accent-secondary: #FBE7C6;  /* Pale Yellow/Tan for hover */
+    --color-accent-text: #202020;       /* Blackish text on yellow bg */
+  }
+
+  /* ===== DARK MODE ===== */
+  .dark {
+    /* Background Tokens */
+    --color-bg-primary: #202020;        /* Blackish (not pure black #000) */
+    --color-bg-surface: #3F3F3F;        /* Dark grey for elevated surfaces */
+
+    /* Text Tokens */
+    --color-text-primary: #FFFFFF;      /* White for main text */
+    --color-text-secondary: #B0B0B0;    /* Light-medium grey for secondary */
+
+    /* Border Tokens */
+    --color-border-subtle: #505050;     /* Medium-dark grey for borders */
+
+    /* Accent Tokens (Dynamic Yellow - same in dark) */
+    --color-accent-primary: #FFD60A;    /* Dynamic Yellow */
+    --color-accent-secondary: #D9B600;  /* Desaturated Yellow for hover */
+    --color-accent-text: #202020;       /* Blackish text on yellow bg */
+  }
+
+  /* ===== GLOBAL STYLES ===== */
+  html {
+    scroll-behavior: smooth;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  body {
+    @apply bg-bg-primary text-text-primary font-sans;
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}
+
+/* ============================================
+   CUSTOM SCROLLBAR (Light/Dark Adaptive)
+   ============================================ */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background-color: var(--color-bg-surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--color-border-subtle);
+  border-radius: 9999px;
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--color-text-secondary);
+}
+
+/* ============================================
+   12-COLUMN GRID UTILITY CLASS
+   For implementing Bento Grid layouts
+   ============================================ */
+@layer components {
+  .grid-12 {
+    display: grid;
+    grid-template-columns: repeat(12, 1fr);
+    gap: 1.5rem;
+  }
+
+  /* Responsive breakpoints for 12-column grid */
+  @media (max-width: 767px) {
+    .grid-12 {
+      grid-template-columns: 1fr; /* Stack on mobile */
+    }
+  }
+}

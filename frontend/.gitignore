@@ -1,0 +1,47 @@
+# Nuxt build artifacts
+.nuxt
+.output
+dist
+.nitro
+
+# Dependencies
+node_modules
+.pnpm-store
+
+# IDE specific
+.idea
+.vscode
+*.swp
+*.swo
+*~
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Cache
+.cache
+.nuxt-cache
+.vite-cache
+
+# Test files
+test-*.html
+coverage/
+.nyc_output/
+
+# Temporary files
+*.tmp
+*.bak
+*_temp.*
