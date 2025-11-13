@@ -709,18 +709,6 @@ DELETE /api/wisata/{id}
 - [ ] Preference persists
 - [ ] All pages styled correctly
 
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Please follow these steps:
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
 ### Coding Standards
 
 - **Frontend:** Follow Vue 3 Composition API best practices
@@ -729,22 +717,4 @@ Contributions are welcome! Please follow these steps:
 
 ---
 
-## 📝 License
-
-This project is open source and available under the [MIT License](LICENSE).
-
----
-
-## 👨‍💻 Authors
-
-- **Your Name** - Initial work - [YourGitHub](https://github.com/yourusername)
-
----
-
-## 📞 Support
-
-For support, email support@wisatabahari.id or create an issue in this repository.
-
----
-
-**Built with ❤️ for Indonesian marine tourism**
+### Dzikri Muhammad Arkannur
